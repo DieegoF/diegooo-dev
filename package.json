@@ -1,0 +1,13 @@
+{
+  "name": "diegodev-site",
+  "private": true,
+  "type": "module",
+  "description": "Sitio estático de diegodev.com.ar. Vercel lo sirve tal cual; este package.json es solo para el CI.",
+  "scripts": {
+    "test": "node tests/check-site.mjs",
+    "check": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
