@@ -1,0 +1,19 @@
+# CI de diegodev.com.ar: usa el CI compartido de diegodev (DieegoF/diegodev-ci).
+# Sitio estático: el "test" revisa links internos, sitemap, SEO, WhatsApp, JSON-LD y el JavaScript inline.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    uses: DieegoF/diegodev-ci/.github/workflows/node-web.yml@v1
+    with:
+      node-version: "22"
+      require: "test"

@@ -1,0 +1,8 @@
+# Archivos del CI y del repo que no tienen que quedar publicados en la web
+.github
+tests
+node_modules
+package.json
+package-lock.json
+CLAUDE.md
+README.md
