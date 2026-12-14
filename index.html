@@ -228,6 +228,13 @@
   .product__links .btn { padding: 0.65rem 1rem; font-size: var(--t-xs); }
   .product__sub { font-family: var(--f-mono); font-size: var(--t-xs); color: var(--ink-soft); text-decoration: none; }
   .product__sub:hover { color: var(--accent); }
+  .quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 0; }
+  .testimonial { margin: 0; display: grid; grid-template-rows: 1fr auto; gap: 1.25rem; padding: 1.5rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-md); min-width: 0; }
+  .testimonial blockquote { margin: 0; font-size: var(--t-lg); line-height: 1.35; color: var(--ink); }
+  .testimonial blockquote::before { content: "\201C"; display: block; font-size: 3rem; line-height: 0.8; color: var(--accent); margin-bottom: 0.25rem; }
+  .testimonial figcaption { display: grid; gap: 0.15rem; padding-top: 1rem; border-top: 1px solid var(--hairline); }
+  .testimonial figcaption strong { font-weight: 600; color: var(--ink); }
+  .testimonial figcaption span { color: var(--ink-faint); }
   .concepts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
   .concept { display: grid; grid-template-rows: auto auto 1fr auto; gap: 1.1rem; padding: 1.4rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-md); min-width: 0; }
   .concept__top { display: grid; justify-items: start; gap: 0.7rem; }
@@ -350,6 +357,7 @@
     .step { padding: 0 0 0 2.4rem; }
     .services { grid-template-columns: minmax(0, 1fr); }
     .products { grid-template-columns: minmax(0, 1fr); }
+    .quotes { grid-template-columns: minmax(0, 1fr); }
     .concepts { grid-template-columns: minmax(0, 1fr); max-width: 34rem; }
     .service, .service + .service { padding: 1.5rem 0; border-left: 0; }
     .service + .service { border-top: 1px solid var(--hairline); }
@@ -1120,6 +1128,28 @@
           <a class="btn btn--solid" href="https://hacemeprecio.diegodev.com.ar" target="_blank" rel="noopener">Ver Haceme Precio <span aria-hidden="true">↗</span></a>
         </div>
       </article>
+    </div>
+  </section>
+
+  <section id="clientes" class="act-flow wrap" aria-labelledby="clientes-title">
+    <div class="act-head" data-reveal>
+      <p class="eyebrow">Clientes</p>
+      <h2 class="h2" id="clientes-title">Lo que dicen los que ya lo usan.</h2>
+      <p class="lede">Locales de comida que toman sus pedidos con DeliFast. Son mensajes que me mandaron por WhatsApp, recortados para que se lean rápido.</p>
+    </div>
+    <div class="quotes">
+      <figure class="testimonial" data-reveal style="--d:0ms">
+        <blockquote><p>Viene todo joya. Cuesta que la gente se acostumbre, pero de a poco. La app viene de diez, ningún inconveniente.</p></blockquote>
+        <figcaption><strong>Pibeburger</strong><span class="mono">cliente de DeliFast</span></figcaption>
+      </figure>
+      <figure class="testimonial" data-reveal style="--d:90ms">
+        <blockquote><p>Este finde todo perfecto, un lujo. La gente ya va pidiendo más, así que está buenísimo.</p></blockquote>
+        <figcaption><strong>Cornisa Pizza</strong><span class="mono">cliente de DeliFast</span></figcaption>
+      </figure>
+      <figure class="testimonial" data-reveal style="--d:180ms">
+        <blockquote><p>No hubo complicaciones, por suerte. Ya le voy agarrando la mano a las promociones y a subirles las imágenes.</p></blockquote>
+        <figcaption><strong>Desmenuzaditos</strong><span class="mono">cliente de DeliFast</span></figcaption>
+      </figure>
     </div>
   </section>
 
